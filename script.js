@@ -1,0 +1,3 @@
+function tellsomething() {
+	alert("peekaboooooo")	
+}
